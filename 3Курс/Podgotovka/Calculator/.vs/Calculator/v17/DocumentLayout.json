@@ -3,8 +3,19 @@
   "WorkspaceRootPath": "C:\\Users\\Acer\\source\\repos\\lr.MDK.01.02\\3\u041A\u0443\u0440\u0441\\Podgotovka\\Calculator\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{344969B7-BF7D-45A5-8DCE-472E5FB8FFFD}|Calculator.csproj|c:\\users\\acer\\source\\repos\\lr.mdk.01.02\\3\u043A\u0443\u0440\u0441\\podgotovka\\calculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{344969B7-BF7D-45A5-8DCE-472E5FB8FFFD}|Calculator.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{05D30DA1-3C1D-4E66-AAB6-97599521CB27}|..\\TestCalculator\\TestCalculator.csproj|c:\\users\\acer\\source\\repos\\lr.mdk.01.02\\3\u043A\u0443\u0440\u0441\\podgotovka\\testcalculator\\calculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344969B7-BF7D-45A5-8DCE-472E5FB8FFFD}|Calculator.csproj|c:\\users\\acer\\source\\repos\\lr.mdk.01.02\\3\u043A\u0443\u0440\u0441\\podgotovka\\calculator\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{344969B7-BF7D-45A5-8DCE-472E5FB8FFFD}|Calculator.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344969B7-BF7D-45A5-8DCE-472E5FB8FFFD}|Calculator.csproj|c:\\users\\acer\\source\\repos\\lr.mdk.01.02\\3\u043A\u0443\u0440\u0441\\podgotovka\\calculator\\calculators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{344969B7-BF7D-45A5-8DCE-472E5FB8FFFD}|Calculator.csproj|solutionrelative:calculators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344969B7-BF7D-45A5-8DCE-472E5FB8FFFD}|Calculator.csproj|C:\\Users\\Acer\\source\\repos\\lr.MDK.01.02\\3\u041A\u0443\u0440\u0441\\Podgotovka\\Calculator\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{344969B7-BF7D-45A5-8DCE-472E5FB8FFFD}|Calculator.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,7 +25,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -42,15 +53,53 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lr.MDK.01.02\\3\u041A\u0443\u0440\u0441\\Podgotovka\\Calculator\\Form1.cs",
-              "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lr.MDK.01.02\\3\u041A\u0443\u0440\u0441\\Podgotovka\\Calculator\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "RelativeToolTip": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentIndex": 2,
+              "Title": "Calculators.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lr.MDK.01.02\\3\u041A\u0443\u0440\u0441\\Podgotovka\\Calculator\\Calculators.cs",
+              "RelativeDocumentMoniker": "Calculators.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lr.MDK.01.02\\3\u041A\u0443\u0440\u0441\\Podgotovka\\Calculator\\Calculators.cs",
+              "RelativeToolTip": "Calculators.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T14:20:17.086Z",
-              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+              "WhenOpened": "2026-12-20T17:25:09.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CalculatorTests.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lr.MDK.01.02\\3\u041A\u0443\u0440\u0441\\Podgotovka\\TestCalculator\\CalculatorTests.cs",
+              "RelativeDocumentMoniker": "..\\TestCalculator\\CalculatorTests.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lr.MDK.01.02\\3\u041A\u0443\u0440\u0441\\Podgotovka\\TestCalculator\\CalculatorTests.cs",
+              "RelativeToolTip": "..\\TestCalculator\\CalculatorTests.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwA0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T17:24:28.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lr.MDK.01.02\\3\u041A\u0443\u0440\u0441\\Podgotovka\\Calculator\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lr.MDK.01.02\\3\u041A\u0443\u0440\u0441\\Podgotovka\\Calculator\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T17:11:05.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\lr.MDK.01.02\\3\u041A\u0443\u0440\u0441\\Podgotovka\\Calculator\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\lr.MDK.01.02\\3\u041A\u0443\u0440\u0441\\Podgotovka\\Calculator\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T17:01:29.622Z"
             }
           ]
         }
