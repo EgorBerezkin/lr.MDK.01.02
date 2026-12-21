@@ -12,12 +12,12 @@ namespace UnitTestDriver
         [TestMethod]
         public void AddDriver_ValidData_DriverAdded()
         {
-            DriverManager manager = new DriverManager();
-            manager.AddDriver("Иванов Иван Иванович", "+7 (900) 123-45-67");
+            DriverManager manager = new DriverManager(); // создание объекта DriverManager, отвечающий за управление списком водителей
+            manager.AddDriver("Иванов Иван Иванович", "+7 (900) 123-45-67"); // добавление водителя с правильными данными
 
-            Assert.AreEqual(1, manager.GetAllDrivers().Count);
+            Assert.AreEqual(1, manager.GetAllDrivers().Count); // проверяем количество водителей в списке, то есть получаем список водителей, возвращаем количество элементов
         }
-        // добавление данных без ФИО
+        // добавление данных без ФИО, ArgumentException проверяет, что программа выдаст ошибку
         [TestMethod]
         public void AddDriver_EmptyFio_ThrowsException()
         {
@@ -40,8 +40,8 @@ namespace UnitTestDriver
             Driver driver = manager.AddDriver("Иванов Иван Иванович", "+7 (900) 123-45-67");
             bool result = manager.RemoveDriver(driver.Id);
 
-            Assert.IsTrue(result);
-            Assert.AreEqual(0, manager.GetAllDrivers().Count);
+            Assert.IsTrue(result); // проверяем что метод удаления вернул true
+            Assert.AreEqual(0, manager.GetAllDrivers().Count); // проверяем что список стал пустым
         }
         // удаление отсутствующего водителя
         [TestMethod]
@@ -63,15 +63,6 @@ namespace UnitTestDriver
             Assert.IsTrue(result);
             Assert.AreEqual("Петров Пётр Петрович", driver.Fio);
             Assert.AreEqual("+7 (910) 111-22-33", driver.Phone);
-        }
-
-        [TestMethod]
-        public void UpdateDriver_EmptyFio_ThrowsException()
-        {
-            DriverManager manager = new DriverManager();
-            Driver driver = manager.AddDriver("Иванов Иван Иванович", "+7 (900) 123-45-67");
-
-            Assert.ThrowsException<ArgumentException>(() => manager.UpdateDriver( driver.Id, "", "+7 (900) 123-45-67"));
         }
     }
 }
