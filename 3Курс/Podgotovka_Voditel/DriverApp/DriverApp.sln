@@ -5,6 +5,10 @@ VisualStudioVersion = 17.14.36429.23 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DriverApp", "DriverApp.csproj", "{4B3AD17D-F7C0-4A79-AFC7-ECC535CB8C2C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryDrivers", "..\LibraryDrivers\LibraryDrivers.csproj", "{CDD0FB5C-A3F4-402D-8C37-822627BA337F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UnitTestDriver", "..\UnitTestDriver\UnitTestDriver.csproj", "{09F35A32-9FE6-49EC-A08F-2C9C2DCF363E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +19,14 @@ Global
 		{4B3AD17D-F7C0-4A79-AFC7-ECC535CB8C2C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4B3AD17D-F7C0-4A79-AFC7-ECC535CB8C2C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4B3AD17D-F7C0-4A79-AFC7-ECC535CB8C2C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CDD0FB5C-A3F4-402D-8C37-822627BA337F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CDD0FB5C-A3F4-402D-8C37-822627BA337F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CDD0FB5C-A3F4-402D-8C37-822627BA337F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CDD0FB5C-A3F4-402D-8C37-822627BA337F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{09F35A32-9FE6-49EC-A08F-2C9C2DCF363E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09F35A32-9FE6-49EC-A08F-2C9C2DCF363E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09F35A32-9FE6-49EC-A08F-2C9C2DCF363E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{09F35A32-9FE6-49EC-A08F-2C9C2DCF363E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
